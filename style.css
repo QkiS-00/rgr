@@ -1,0 +1,7 @@
+html, body { margin: 0; height: 100%; overflow: hidden; font-family: sans-serif; }
+body { display: flex; flex-direction: column; }
+#view { flex: 1 1 0; min-height: 0; }
+#status {
+  flex: none; padding: 4px 10px; font-size: 12px; color: #333;
+  background: #eceef1; border-top: 1px solid #c4c8cf;
+}

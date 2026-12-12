@@ -1,0 +1,12 @@
+{
+  "name": "rgr3-tableview",
+  "version": "1.0.0",
+  "description": "РГР, варіант 3: програма показу таблиць",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "*"
+  }
+}
